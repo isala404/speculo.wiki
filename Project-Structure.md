@@ -1,5 +1,3 @@
-# Project Structure
-
 ```
 ├── README.md
 ├── api                                                   # api microservices
