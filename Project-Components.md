@@ -1,5 +1,3 @@
-Welcome to the speculo wiki!
-
 ## Client-Side
 
 ### User Dashboard
